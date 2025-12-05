@@ -40,7 +40,7 @@ def run_ollama_prompt(model: str, prompt: str, max_tokens: int = 256):
     """
     # Use shlex to be safe with spaces
     # We'll feed prompt via stdin to avoid shell escaping issues
-    cmd = ["ollama", "run", model, "--quiet"]
+    cmd = ["ollama", "run", model]
     try:
         p = subprocess.run(cmd, input=prompt, text=True, capture_output=True, check=True)
         # Ollama prints model output to stdout; capture and return
