@@ -7,7 +7,7 @@ import json
 import os
 
 # Load local embedding model (sentence-transformers)
-EMBED_MODEL = "all-MiniLM-L6-v2"  # local model name
+EMBED_MODEL = "gemma"  # local model name
 embedder = SentenceTransformer(EMBED_MODEL)
 
 def embed_text(text: str):
